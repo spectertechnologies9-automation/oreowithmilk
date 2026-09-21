@@ -1,0 +1,27 @@
+# Specter Automations — https://specterautomations.in
+# Allow everything. This is a public marketing site with nothing private.
+
+User-agent: *
+Allow: /
+
+# Explicitly welcome the major crawlers, including AI crawlers that
+# increasingly drive brand discovery. Remove any you'd rather block.
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+Sitemap: https://specterautomations.in/sitemap.xml
